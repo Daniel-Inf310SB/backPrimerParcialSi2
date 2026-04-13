@@ -1,0 +1,18 @@
+# 🔐 Variables de entorno
+.env
+.env.*
+
+# 🔥 Firebase
+firebase-service-account.json
+
+# 🐍 Python
+__pycache__/
+*.pyc
+venv/
+
+# 🧠 IDEs
+.idea/
+.vscode/
+
+# 🗃️ Otros
+*.log
